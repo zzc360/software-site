@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>软件分享站 - 实用软件资源</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 顶部 -->
+  <header class="header">
+    <div class="container">
+      <h1 class="logo">📦 软件分享站</h1>
+      <p class="subtitle">分享实用电脑软件 · 迅雷 / 夸克 / 百度网盘下载</p>
+    </div>
+  </header>
+
+  <!-- 搜索区 -->
+  <section class="search-section">
+    <div class="container">
+      <div class="search-box">
+        <input
+          type="text"
+          id="searchInput"
+          class="search-input"
+          placeholder="搜索软件名称或版本，如：PS 2025、CAD…"
+          autocomplete="off"
+        >
+        <button id="searchClear" class="search-clear" title="清除">✕</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 分类筛选 -->
+  <section class="filter-section">
+    <div class="container">
+      <div class="filter-bar">
+        <div class="category-tabs" id="categoryTabs">
+          <!-- JS 动态生成 -->
+        </div>
+        <span class="result-count" id="resultCount"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 软件列表 -->
+  <main class="main">
+    <div class="container">
+      <div class="card-grid" id="cardGrid">
+        <!-- JS 动态生成 -->
+      </div>
+      <div class="empty-state" id="emptyState" style="display:none;">
+        <div class="empty-icon">📭</div>
+        <p>没有找到匹配的软件</p>
+        <p class="empty-hint">试试其他关键词或分类</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- 分页 -->
+  <nav class="pagination" id="pagination">
+    <!-- JS 动态生成 -->
+  </nav>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 软件分享站 · 资源来自网络，仅供学习交流</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
